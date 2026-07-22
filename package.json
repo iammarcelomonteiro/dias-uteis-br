@@ -1,0 +1,35 @@
+{
+  "name": "dias-uteis-br",
+  "version": "1.0.0",
+  "description": "Calcula a quantidade de dias úteis entre duas datas no contexto do Brasil, considerando feriados nacionais fixos e móveis.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node teste.js"
+  },
+  "keywords": [
+    "dias-uteis",
+    "feriados",
+    "brasil",
+    "business-days",
+    "holidays",
+    "pascoa",
+    "calendario"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "pascoa.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SEU_USUARIO/dias-uteis-br.git"
+  }
+}
